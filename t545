@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PROGAMINGYOU – Shooting Games</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>PROGAMINGYOU</h1>
+  <p>Play Free Shooting Games Online</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#game">Games</a>
+  <a href="#">About</a>
+</nav>
+
+<section id="game">
+  <h2>Target Shooter Game</h2>
+  <canvas id="gameCanvas" width="600" height="400"></canvas>
+  <p>Click on the red targets to score points 🎯</p>
+</section>
+
+<script src="game.js"></script>
+</body>
+</html>
+ 
